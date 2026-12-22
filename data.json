@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T01:34:11+00:00",
+  "updated_at": "2026-12-22T03:28:04+00:00",
   "source": "Yahoo Finance (yfinance)",
   "groups": [
     {
@@ -10,33 +10,66 @@
           "name": "美國 費城半導體",
           "ticker": "^SOX",
           "note": "",
-          "close": 10194.41,
-          "date": "2026-12-18",
-          "r5d": 11.2,
-          "r1m": 5.61,
-          "rytd": 43.93
+          "close": 10125.62,
+          "date": "2026-12-21",
+          "r5d": 13.95,
+          "r1m": 20.42,
+          "rytd": 42.95
         },
         {
           "group": "成熟市場",
           "name": "美國 Nasdaq 100",
           "ticker": "^NDX",
           "note": "",
-          "close": 27826.76,
-          "date": "2026-12-18",
-          "r5d": 5.75,
-          "r1m": 2.62,
-          "rytd": 10.21
+          "close": 27897.92,
+          "date": "2026-12-21",
+          "r5d": 7.5,
+          "r1m": 11.46,
+          "rytd": 10.49
         },
         {
           "group": "成熟市場",
           "name": "美國 S&P 500",
           "ticker": "^GSPC",
           "note": "",
-          "close": 7301.33,
-          "date": "2026-12-18",
-          "r5d": 3.33,
-          "r1m": -0.3,
-          "rytd": 6.66
+          "close": 7349.16,
+          "date": "2026-12-21",
+          "r5d": 5.22,
+          "r1m": 6.35,
+          "rytd": 7.36
+        },
+        {
+          "group": "成熟市場",
+          "name": "日本 日經 225",
+          "ticker": "^N225",
+          "note": "",
+          "close": 61438.76,
+          "date": "2026-12-21",
+          "r5d": 4.7,
+          "r1m": 8.86,
+          "rytd": 22.05
+        },
+        {
+          "group": "成熟市場",
+          "name": "MSCI 發達市場",
+          "ticker": "URTH",
+          "note": "以 iShares MSCI World ETF (URTH) 代替",
+          "close": 197.25,
+          "date": "2026-12-21",
+          "r5d": 3.84,
+          "r1m": 5.24,
+          "rytd": 6.18
+        },
+        {
+          "group": "成熟市場",
+          "name": "美國 道瓊工業",
+          "ticker": "^DJI",
+          "note": "",
+          "close": 49799.83,
+          "date": "2026-12-21",
+          "r5d": 2.68,
+          "r1m": 3.43,
+          "rytd": 3.61
         },
         {
           "group": "成熟市場",
@@ -51,47 +84,14 @@
         },
         {
           "group": "成熟市場",
-          "name": "美國 道瓊工業",
-          "ticker": "^DJI",
-          "note": "",
-          "close": 49574.63,
-          "date": "2026-12-18",
-          "r5d": 1.19,
-          "r1m": -1.24,
-          "rytd": 3.14
-        },
-        {
-          "group": "成熟市場",
-          "name": "MSCI 發達市場",
-          "ticker": "URTH",
-          "note": "以 iShares MSCI World ETF (URTH) 代替",
-          "close": 193.52,
-          "date": "2026-12-17",
-          "r5d": 0.93,
-          "r1m": -2.62,
-          "rytd": 4.17
-        },
-        {
-          "group": "成熟市場",
-          "name": "日本 日經 225",
-          "ticker": "^N225",
-          "note": "",
-          "close": 59765.96,
-          "date": "2026-12-17",
-          "r5d": -0.08,
-          "r1m": 1.54,
-          "rytd": 18.73
-        },
-        {
-          "group": "成熟市場",
           "name": "歐洲 STOXX 600",
           "ticker": "^STOXX",
           "note": "",
-          "close": 636.55,
-          "date": "2026-12-17",
-          "r5d": -1.74,
-          "r1m": -2.18,
-          "rytd": 7.38
+          "close": 647.1,
+          "date": "2026-12-21",
+          "r5d": 0.77,
+          "r1m": 3.43,
+          "rytd": 9.16
         }
       ]
     },
@@ -100,58 +100,58 @@
       "rows": [
         {
           "group": "亞洲市場",
+          "name": "台灣 加權指數 TAIEX",
+          "ticker": "^TWII",
+          "note": "",
+          "close": 39520.69,
+          "date": "2026-12-21",
+          "r5d": 6.73,
+          "r1m": 9.68,
+          "rytd": 36.45
+        },
+        {
+          "group": "亞洲市場",
+          "name": "韓國 KOSPI",
+          "ticker": "^KS11",
+          "note": "",
+          "close": 5290.34,
+          "date": "2026-12-21",
+          "r5d": 3.1,
+          "r1m": 8.63,
+          "rytd": 25.54
+        },
+        {
+          "group": "亞洲市場",
           "name": "MSCI 亞洲（日本除外）",
           "ticker": "AAXJ",
           "note": "以 iShares MSCI All Country Asia ex Japan ETF (AAXJ) 代替",
-          "close": 99.38,
-          "date": "2026-12-17",
-          "r5d": 1.01,
-          "r1m": -0.79,
-          "rytd": 6.72
+          "close": 99.31,
+          "date": "2026-12-21",
+          "r5d": 2.09,
+          "r1m": 7.08,
+          "rytd": 6.65
         },
         {
           "group": "亞洲市場",
-          "name": "越南 VN-Index",
-          "ticker": "VNM",
-          "note": "以 VanEck Vietnam ETF (VNM, 美元計價) 代替",
-          "close": 16.06,
-          "date": "2026-12-17",
-          "r5d": 0.56,
-          "r1m": -3.66,
-          "rytd": -15.83
-        },
-        {
-          "group": "亞洲市場",
-          "name": "泰國 SET",
-          "ticker": "THD",
-          "note": "以 iShares MSCI Thailand ETF (THD, 美元計價) 代替",
-          "close": 64.78,
-          "date": "2026-12-17",
-          "r5d": -0.06,
-          "r1m": -2.83,
-          "rytd": 8.56
-        },
-        {
-          "group": "亞洲市場",
-          "name": "印度 Nifty 50",
-          "ticker": "^NSEI",
+          "name": "印尼 JCI",
+          "ticker": "^JKSE",
           "note": "",
-          "close": 25660.25,
-          "date": "2026-12-17",
-          "r5d": -0.23,
-          "r1m": 1.07,
-          "rytd": -1.8
+          "close": 5191.83,
+          "date": "2026-12-21",
+          "r5d": 0.41,
+          "r1m": 0.88,
+          "rytd": -39.96
         },
         {
           "group": "亞洲市場",
-          "name": "印度 BSE 500",
-          "ticker": "BSE-500.BO",
-          "note": "代替 Nifty MidSmall 400",
-          "close": 37652.14,
-          "date": "2026-12-17",
-          "r5d": -0.3,
-          "r1m": 0.91,
-          "rytd": 0.56
+          "name": "澳洲 ASX 200",
+          "ticker": "^AXJO",
+          "note": "",
+          "close": 8875.3,
+          "date": "2026-12-21",
+          "r5d": 0.11,
+          "r1m": 3.29,
+          "rytd": 1.85
         },
         {
           "group": "亞洲市場",
@@ -159,106 +159,106 @@
           "ticker": "510300.SS",
           "note": "以華泰柏瑞滬深300 ETF (510300.SS) 代替",
           "close": 4.07,
-          "date": "2026-12-17",
-          "r5d": -0.59,
-          "r1m": 0.67,
-          "rytd": -14.39
+          "date": "2026-12-18",
+          "r5d": 0.06,
+          "r1m": 0.28,
+          "rytd": -14.38
         },
         {
           "group": "亞洲市場",
-          "name": "澳洲 ASX 200",
-          "ticker": "^AXJO",
-          "note": "",
-          "close": 8788.3,
-          "date": "2026-12-18",
-          "r5d": -0.97,
-          "r1m": -0.38,
-          "rytd": 0.85
+          "name": "泰國 SET",
+          "ticker": "THD",
+          "note": "以 iShares MSCI Thailand ETF (THD, 美元計價) 代替",
+          "close": 64.58,
+          "date": "2026-12-21",
+          "r5d": -0.22,
+          "r1m": 0.26,
+          "rytd": 8.23
         },
         {
           "group": "亞洲市場",
           "name": "中國 上証綜指",
           "ticker": "000001.SS",
           "note": "",
-          "close": 3616.04,
-          "date": "2026-12-17",
-          "r5d": -1.0,
-          "r1m": 0.88,
-          "rytd": -8.89
-        },
-        {
-          "group": "亞洲市場",
-          "name": "台灣 加權指數 TAIEX",
-          "ticker": "^TWII",
-          "note": "",
-          "close": 38267.23,
-          "date": "2026-12-17",
-          "r5d": -1.58,
-          "r1m": -4.55,
-          "rytd": 32.12
-        },
-        {
-          "group": "亞洲市場",
-          "name": "馬來西亞 KLCI",
-          "ticker": "^KLSE",
-          "note": "",
-          "close": 1511.64,
-          "date": "2026-12-17",
-          "r5d": -1.62,
-          "r1m": -4.03,
-          "rytd": -10.03
+          "close": 3624.26,
+          "date": "2026-12-21",
+          "r5d": -0.23,
+          "r1m": 2.56,
+          "rytd": -8.68
         },
         {
           "group": "亞洲市場",
           "name": "香港 恒生指數",
           "ticker": "^HSI",
           "note": "",
-          "close": 21872.67,
-          "date": "2026-12-17",
-          "r5d": -2.46,
-          "r1m": -6.96,
-          "rytd": -14.66
+          "close": 22214.8,
+          "date": "2026-12-21",
+          "r5d": -0.53,
+          "r1m": -0.87,
+          "rytd": -13.33
         },
         {
           "group": "亞洲市場",
-          "name": "韓國 KOSPI",
-          "ticker": "^KS11",
+          "name": "馬來西亞 KLCI",
+          "ticker": "^KLSE",
           "note": "",
-          "close": 5153.66,
-          "date": "2026-12-17",
-          "r5d": -3.69,
-          "r1m": 3.73,
-          "rytd": 22.29
+          "close": 1509.67,
+          "date": "2026-12-21",
+          "r5d": -0.92,
+          "r1m": -3.01,
+          "rytd": -10.14
         },
         {
           "group": "亞洲市場",
           "name": "新加坡 STI",
           "ticker": "^STI",
           "note": "",
-          "close": 4687.85,
-          "date": "2026-12-17",
-          "r5d": -4.51,
-          "r1m": -8.25,
-          "rytd": 0.9
+          "close": 4774.39,
+          "date": "2026-12-21",
+          "r5d": -0.98,
+          "r1m": -4.04,
+          "rytd": 2.76
         },
         {
           "group": "亞洲市場",
-          "name": "印尼 JCI",
-          "ticker": "^JKSE",
+          "name": "印度 BSE 500",
+          "ticker": "BSE-500.BO",
+          "note": "代替 Nifty MidSmall 400",
+          "close": 37488.56,
+          "date": "2026-12-21",
+          "r5d": -1.16,
+          "r1m": -0.66,
+          "rytd": 0.12
+        },
+        {
+          "group": "亞洲市場",
+          "name": "印度 Nifty 50",
+          "ticker": "^NSEI",
           "note": "",
-          "close": 5061.28,
-          "date": "2026-12-17",
-          "r5d": -4.73,
-          "r1m": -4.59,
-          "rytd": -41.47
+          "close": 25562.55,
+          "date": "2026-12-21",
+          "r5d": -1.42,
+          "r1m": -0.92,
+          "rytd": -2.17
+        },
+        {
+          "group": "亞洲市場",
+          "name": "越南 VN-Index",
+          "ticker": "VNM",
+          "note": "以 VanEck Vietnam ETF (VNM, 美元計價) 代替",
+          "close": 15.31,
+          "date": "2026-12-21",
+          "r5d": -3.89,
+          "r1m": -5.61,
+          "rytd": -19.76
         },
         {
           "group": "亞洲市場",
           "name": "菲律賓 PSEi",
           "ticker": "PSEI.PS",
           "note": "",
-          "close": 5597.12,
-          "date": "2026-12-18",
+          "close": null,
+          "date": null,
           "r5d": null,
           "r1m": null,
           "rytd": null
@@ -266,5 +266,7 @@
       ]
     }
   ],
-  "failed": []
+  "failed": [
+    "PSEI.PS"
+  ]
 }
