@@ -1,21 +1,10 @@
 {
-  "updated_at": "2026-12-25T02:44:06+00:00",
+  "updated_at": "2026-12-26T02:34:00+00:00",
   "source": "Yahoo Finance (yfinance)",
   "groups": [
     {
       "name": "成熟市場",
       "rows": [
-        {
-          "group": "成熟市場",
-          "name": "日本 TOPIX",
-          "ticker": "1306.T",
-          "note": "以 NEXT FUNDS TOPIX ETF (1306.T) 代替",
-          "close": 412.9,
-          "date": "2026-12-24",
-          "r5d": 4.82,
-          "r1m": 4.29,
-          "rytd": 15.37
-        },
         {
           "group": "成熟市場",
           "name": "歐洲 STOXX 600",
@@ -59,6 +48,17 @@
           "r5d": 3.2,
           "r1m": 1.04,
           "rytd": 5.15
+        },
+        {
+          "group": "成熟市場",
+          "name": "日本 TOPIX",
+          "ticker": "1306.T",
+          "note": "以 NEXT FUNDS TOPIX ETF (1306.T) 代替",
+          "close": 411.2,
+          "date": "2026-12-25",
+          "r5d": 2.62,
+          "r1m": 4.18,
+          "rytd": 14.89
         },
         {
           "group": "成熟市場",
@@ -221,17 +221,6 @@
         },
         {
           "group": "亞洲市場",
-          "name": "中國 滬深 300",
-          "ticker": "510300.SS",
-          "note": "以華泰柏瑞滬深300 ETF (510300.SS) 代替",
-          "close": 4.0,
-          "date": "2026-12-23",
-          "r5d": -1.53,
-          "r1m": -0.5,
-          "rytd": -15.78
-        },
-        {
-          "group": "亞洲市場",
           "name": "印度 BSE 500",
           "ticker": "BSE-500.BO",
           "note": "代替 Nifty MidSmall 400",
@@ -240,6 +229,17 @@
           "r5d": -1.54,
           "r1m": -0.43,
           "rytd": -0.99
+        },
+        {
+          "group": "亞洲市場",
+          "name": "中國 滬深 300",
+          "ticker": "510300.SS",
+          "note": "以華泰柏瑞滬深300 ETF (510300.SS) 代替",
+          "close": 4.01,
+          "date": "2026-12-24",
+          "r5d": -1.6,
+          "r1m": -0.67,
+          "rytd": -15.72
         },
         {
           "group": "亞洲市場",
