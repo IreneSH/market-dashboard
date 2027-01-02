@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T03:05:57+00:00",
+  "updated_at": "2027-01-02T02:51:54+00:00",
   "source": "Yahoo Finance (yfinance)",
   "groups": [
     {
@@ -122,6 +122,17 @@
         },
         {
           "group": "亞洲市場",
+          "name": "中國 滬深 300",
+          "ticker": "510300.SS",
+          "note": "以華泰柏瑞滬深300 ETF (510300.SS) 代替",
+          "close": 4.07,
+          "date": "2026-12-31",
+          "r5d": 1.52,
+          "r1m": null,
+          "rytd": null
+        },
+        {
+          "group": "亞洲市場",
           "name": "澳洲 ASX 200",
           "ticker": "^AXJO",
           "note": "",
@@ -166,17 +177,6 @@
         },
         {
           "group": "亞洲市場",
-          "name": "中國 滬深 300",
-          "ticker": "510300.SS",
-          "note": "以華泰柏瑞滬深300 ETF (510300.SS) 代替",
-          "close": 4.03,
-          "date": "2026-12-30",
-          "r5d": 0.72,
-          "r1m": null,
-          "rytd": null
-        },
-        {
-          "group": "亞洲市場",
           "name": "泰國 SET",
           "ticker": "THD",
           "note": "以 iShares MSCI Thailand ETF (THD, 美元計價) 代替",
@@ -199,34 +199,34 @@
         },
         {
           "group": "亞洲市場",
-          "name": "印尼 JCI",
-          "ticker": "^JKSE",
-          "note": "",
-          "close": 5151.49,
-          "date": "2026-12-30",
-          "r5d": -0.78,
-          "r1m": null,
-          "rytd": null
-        },
-        {
-          "group": "亞洲市場",
           "name": "印度 Nifty 50",
           "ticker": "^NSEI",
           "note": "",
-          "close": 25309.9,
-          "date": "2026-12-31",
-          "r5d": -0.85,
-          "r1m": null,
-          "rytd": null
+          "close": 25275.5,
+          "date": "2027-01-01",
+          "r5d": -0.02,
+          "r1m": -2.39,
+          "rytd": -0.14
         },
         {
           "group": "亞洲市場",
           "name": "印度 BSE 500",
           "ticker": "BSE-500.BO",
           "note": "代替 Nifty MidSmall 400",
-          "close": 37033.14,
-          "date": "2026-12-31",
-          "r5d": -0.87,
+          "close": 37014.97,
+          "date": "2027-01-01",
+          "r5d": -0.16,
+          "r1m": -2.59,
+          "rytd": -0.05
+        },
+        {
+          "group": "亞洲市場",
+          "name": "印尼 JCI",
+          "ticker": "^JKSE",
+          "note": "",
+          "close": 5151.49,
+          "date": "2026-12-30",
+          "r5d": -0.78,
           "r1m": null,
           "rytd": null
         },
